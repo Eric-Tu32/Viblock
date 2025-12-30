@@ -1,0 +1,11 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+#vlc_log
+./vlc_log.txt
+vlc_log.txt

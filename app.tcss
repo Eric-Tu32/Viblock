@@ -1,0 +1,84 @@
+Screen {
+    layout: vertical;
+}
+#results {
+    border: solid gray;
+    height: 4fr;
+    padding: 1;
+    margin-left: 1;
+    margin-right: 1;
+}
+#media-control {
+    border: solid gray;
+    height: 5;
+    padding: 0;
+    margin-left: 1;
+    margin-right: 1;
+}
+#search {
+    border: solid gray;
+    margin-left: 1;
+    margin-right: 1;
+}
+MarqueeButton.links {
+    background: transparent;   /* No background */
+    border: none;              /* No border */
+    color: white;              /* Default text color */
+    padding: 0;                /* Remove extra padding */
+    margin: 0;
+
+    width: 60%;
+    content-align: left middle;
+}
+
+MarqueeButton.links:hover {
+    color: #1E90FF;            /* Change text color on hover (DodgerBlue) */
+}
+
+Button.playlist_links {
+    background: transparent;   /* No background */
+    border: none;              /* No border */
+    color: white;              /* Default text color */
+    padding: 0;                /* Remove extra padding */
+    margin-top: 1;
+
+    width: auto;
+    content-align: left middle;
+}
+
+Button.playlist_links:hover {
+    color: #1E90FF;            /* Change text color on hover (DodgerBlue) */
+}
+
+.descs {
+    margin-bottom: 1;
+    margin-left: 1;
+}
+#left_section   { 
+    width: 1fr; 
+    margin: 0;
+    padding: 0;
+    border: solid gray;
+}
+#center_section { 
+    width: 2fr; 
+    margin: 0;
+    padding: 0;
+    border: solid gray;
+}
+#right_section  { 
+    width: 1fr; 
+    margin: 0;
+    padding: 0;
+    border: solid gray;
+}
+Sidebar {
+    width: 15%;
+    height: 100%;
+    dock: left;
+    border-right: solid grey;
+}
+
+Sidebar.-hidden {
+    display: none;
+}
